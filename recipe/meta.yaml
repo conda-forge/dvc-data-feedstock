@@ -1,5 +1,5 @@
 {% set name = "dvc-data" %}
-{% set version = "3.18.4" %}
+{% set version = "3.18.5" %}
 
 package:
   name: {{ name|lower }}
@@ -7,7 +7,7 @@ package:
 
 source:
   url: https://files.pythonhosted.org/packages/source/{{ name[0] }}/{{ name }}/{{ name.replace('-', '_') }}-{{ version }}.tar.gz
-  sha256: 308c103c40f813a69fe2cb43009dc5c6604acc2d12dc0cc43803f85f5950008b
+  sha256: 591cf52e6feefb1a7a005e5cc5db474b1060527d81513335379ae0751b712321
 
 build:
   noarch: python
